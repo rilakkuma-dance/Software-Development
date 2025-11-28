@@ -1,0 +1,5 @@
+ID,Name,Email,Password,Subjects
+000001,John Doe,john.doe@university.com,Password123,"[{""""SubjectID"""": """"101"""", """"mark"""": 78}, {""""SubjectID"""": """"202"""", """"mark"""": 85}]"
+000002,Jane Smith,jane.smith@university.com,Password456,"[{""""SubjectID"""": """"303"""", """"mark"""": 92}]"
+000003,Yuka Maruyama,yuka.maruyama@university.com,Password104,"[{""SubjectID"": ""102"", ""mark"": 0}, {""SubjectID"": ""103"", ""mark"": 0}]"
+715638,Wai Kit Lau,waikit.lau@university.com,Password111,"[{""""SubjectID"""": """"101"""", """"mark"""": 0}, {""""SubjectID"""": """"203"""", """"mark"""": 0}, {""""SubjectID"""": """"103"""", """"mark"""": 0}]"
